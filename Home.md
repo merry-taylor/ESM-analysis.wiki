@@ -3,4 +3,12 @@ This code performs SNR and percent ripple analysis for bSSFP images.  The formul
 
 Running the code:
 Running EllipticalNoiseAnalysis_PaperTissues_Hoff_methods.m will give you a .mat file with the calculated SNR and percent ripple for GAS, GS, and AS for fat, gray matter, and cartilage.
-Running EllipticalNoiseAnalysis_PaperTissues_Hoff_methods.m will give you a .mat file with the calculated SNR and percent ripple for CS, SOS, and LGS (often referred to as ESM in the code).
+Running EllipticalNoiseAnalysis_AbstractTissues.m will give you a .mat file with the calculated SNR and percent ripple for CS, SOS, and LGS (often referred to as ESM in the code) for the same tissues.
+
+If you want the resulting images from each combination method:
+SOS:
+CS:
+LGS:
+GS:
+AS:
+GAS:
